@@ -2,7 +2,7 @@
 
 I'm **lysanxia** (also known as **Xeph_** or even **Xephis** on other platforms) and I am a 21-year-old student at **INSA Toulouse (France)**, studying Computer Science and Network Engineering.
 
-### 🛠️ Technologies & Tools
+### 🛠️ Technologies & Tools:
 
 - **Languages:** JavaScript, Python, GDScript, SQL, R, C++, C, Ada, Java, HTML, CSS, Markdown, Bash
 - **Databases:** PostgreSQL, MySQL
@@ -16,7 +16,7 @@ I'm **lysanxia** (also known as **Xeph_** or even **Xephis** on other platforms)
 
 These are university projects, and I don't currently plan on making them public unless someone specifically asks me about them.
 
-### 🎮 Past Projects
+### 🎮 Past Projects:
 
 - **Bunny Seeker** – A small 2.5D game developed with Godot Engine and GDScript.
   - Features random rabbit movement, escape behaviour and a capture system.
