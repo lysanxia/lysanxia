@@ -6,7 +6,7 @@ I'm **lysanxia** (also known as **Xeph_** or even **Xephis** on other platforms)
 
 - **Languages:** JavaScript, Python, GDScript, SQL, R, C++, C, Ada, Java, HTML, CSS, Markdown, Bash
 - **Databases:** PostgreSQL, MySQL
-- **Tools:** Git, GitHub, Crowdin, RStudio, Quarto
+- **Tools:** Git, GitHub, Crowdin, RStudio, VS Code, Jetbrains Suite, Vegas Pro
 
 ### 🔭 I'm currently working on:
 
